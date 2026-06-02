@@ -1,1 +1,0 @@
-# Sistemas-de-Atenci-n-al-Cliente-en-la-Empresa-Amazon
